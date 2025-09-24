@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>에겐/테토 성향 검사</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>에겐/테토 성향 검사</h1>
+
+    <!-- 성별 선택 -->
+    <h3>성별을 선택하세요:</h3>
+    <label><input type="radio" name="gender" value="여"> 여</label>
+    <label><input type="radio" name="gender" value="남"> 남</label>
+
+    <hr>
+
+    <form id="testForm">
+        <!-- 문항 1 -->
+        <div class="question">
+            <p>1. 감정을 표현할 때 당신의 방식은?</p>
+            <label><input type="radio" name="q1" value="egen"> 부드럽고 섬세하게 표현한다.</label>
+            <label><input type="radio" name="q1" value="teto"> 직설적이고 강하게 표현한다.</label>
+        </div>
+
+        <!-- 문항 2 -->
+        <div class="question">
+            <p>2. 문제를 해결할 때 당신의 접근 방식은?</p>
+            <label><input type="radio" name="q2" value="egen"> 사람들의 감정을 고려하며 해결한다.</label>
+            <label><input type="radio" name="q2" value="teto"> 논리와 결과 중심으로 해결한다.</label>
+        </div>
+
+        <!-- 문항 3 -->
+        <div class="question">
+            <p>3. 리더십 스타일은?</p>
+            <label><input type="radio" name="q3" value="egen"> 팀원들을 배려하며 이끈다.</label>
+            <label><input type="radio" name="q3" value="teto"> 목표 달성 중심으로 이끈다.</label>
+        </div>
+
+        <!-- 문항 4 -->
+        <div class="question">
+            <p>4. 계획을 세울 때 당신의 방식은?</p>
+            <label><input type="radio" name="q4" value="egen"> 유연하게 상황에 맞춰 조절한다.</label>
+            <label><input type="radio" name="q4" value="teto"> 철저하고 구체적인 계획을 따른다.</label>
+        </div>
+
+        <!-- 문항 5 -->
+        <div class="question">
+            <p>5. 새로운 일을 시작할 때 당신의 성향은?</p>
+            <label><input type="radio" name="q5" value="egen"> 먼저 사람들과 상의하고 의견을 듣는다.</label>
+            <label><input type="radio" name="q5" value="teto"> 혼자 계획하고 바로 행동한다.</label>
+        </div>
+
+        <!-- 문항 6 -->
+        <div class="question">
+            <p>6. 스트레스를 받을 때 당신의 반응은?</p>
+            <label><input type="radio" name="q6" value="egen"> 감정을 표현하며 주변과 공유한다.</label>
+            <label><input type="radio" name="q6" value="teto"> 문제 해결에 집중하며 참고 견딘다.</label>
+        </div>
+
+        <!-- 문항 7 -->
+        <div class="question">
+            <p>7. 일의 우선순위를 정할 때?</p>
+            <label><input type="radio" name="q7" value="egen"> 사람과 상황을 고려하여 조정한다.</label>
+            <label><input type="radio" name="q7" value="teto"> 목표 달성 위주로 계획한다.</label>
+        </div>
+
+        <!-- 문항 8 -->
+        <div class="question">
+            <p>8. 팀에서 역할을 맡을 때?</p>
+            <label><input type="radio" name="q8" value="egen"> 조율과 관리 역할을 선호한다.</label>
+            <label><input type="radio" name="q8" value="teto"> 주도적으로 추진하는 역할을 선호한다.</label>
+        </div>
+
+        <!-- 문항 9 -->
+        <div class="question">
+            <p>9. 의사결정을 할 때?</p>
+            <label><input type="radio" name="q9" value="egen"> 감정을 포함해 신중히 판단한다.</label>
+            <label><input type="radio" name="q9" value="teto"> 논리와 사실 중심으로 판단한다.</label>
+        </div>
+
+        <!-- 문항 10 -->
+        <div class="question">
+            <p>10. 주변 사람과 관계 맺을 때?</p>
+            <label><input type="radio" name="q10" value="egen"> 공감과 배려 중심으로 친밀감을 쌓는다.</label>
+            <label><input type="radio" name="q10" value="teto"> 목표 달성과 효율 중심으로 관계를 맺는다.</label>
+        </div>
+
+        <button type="button" onclick="submitTest()">제출</button>
+    </form>
+
+    <div id="result"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
